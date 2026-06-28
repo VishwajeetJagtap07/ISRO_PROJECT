@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyz
+*.pyz?  
+*.pdb
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# PyCharm / VS Code
+.idea/
+.vscode/
+*.iml
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# Data and model caches (optional)
+*.sqlite3
+*.db
+*.h5
+*.hdf5
